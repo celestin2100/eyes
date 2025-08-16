@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VisionGuard | How to Avoid Eye Disease Naturally</title>
+    <meta name="description" content="Deep guide on preventing eye disease through evidence-based nutrition & daily habits. Discover foods, recipes & interactive tips to keep your vision sharp.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="eye health, prevent eye disease, lutein, zeaxanthin, vitamin A, omega-3, carrots, spinach, kale, blue light, digital eye strain">
+    <meta name="author" content="VisionGuard Team">
+    <link rel="icon" href="https://unsplash*com/favicon*ico">
+    <style>
+        :root{
+            --clr-bg:#f7fafc;
+            --clr-primary:#0f172a;
+            --clr-accent:#0ea5e9;
+            --clr-accent-light:#e0f2fe;
+            --radius:.5rem;
+            --shadow:0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+            --font:'Inter', system-ui, sans-serif;
+        }
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{
+            font-family:var(--font);
+            line-height:1.6;
+            color:var(--clr-primary);
+            background:var(--clr-bg);
+            scroll-behavior:smooth;
+        }
+        header{
+            position:sticky;
+            top:0;
+            background:white;
+            box-shadow:var(--shadow);
+            z-index:999;
+        }
+        nav{
+            max-width:1200px;
+            margin:auto;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:.75rem 1rem;
+            flex-wrap:wrap;
+            gap:.5rem;
+        }
+        .brand{
+            font-weight:700;
+            font-size:1.25rem;
+            color:var(--clr-accent);
+        }
+        .nav-links{
+            display:flex;
+            gap:1rem;
+            flex-wrap:wrap;
+        }
+        .nav-links a{
+            color:var(--clr-primary);
+            text-decoration:none;
+            font-weight:500;
+            transition:color .2s;
+        }
+        .nav-links a:hover{color:var(--clr-accent)}
+        main{
+            max-width:1000px;
+            margin:auto;
+            padding:2rem 1rem 6rem;
+        }
+        section{margin-bottom:3rem}
+        h1,h2,h3{line-height:1.2;margin-bottom:.5rem;color:var(--clr-primary)}
+        h1{font-size:2.25rem}
+        h2{font-size:1.75rem}
+        p,li{margin-bottom:.75rem}
+        img{
+            width:100%;
+            border-radius:var(--radius);
+            box-shadow:var(--shadow);
+            margin:.5rem 0;
+        }
+        .grid{
+            display:grid;
+            gap:1rem;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+        }
+        .card{
+            background:white;
+            border-radius:var(--radius);
+            padding:1rem;
+            box-shadow:var(--shadow);
+            transition:transform .2s;
+        }
+        .card:hover{transform:translateY(-4px)}
+        .card img{height:180px;object-fit:cover}
+        .btn{
+            display:inline-block;
+            background:var(--clr-accent);
+            color:white;
+            padding:.5rem 1rem;
+            border:none;
+            border-radius:var(--radius);
+            cursor:pointer;
+            margin-top:.5rem;
+        }
+        footer{
+            position:fixed;
+            bottom:0;
+            left:0;
+            right:0;
+            background:white;
+            text-align:center;
+            padding:.75rem;
+            font-size:.875rem;
+            box-shadow:0 -2px 6px rgb(0 0 0 / .05);
+        }
+        @media(max-width:600px){
+            .nav-links{justify-content:center}
+            main{padding-bottom:7rem}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="brand">VisionGuard</div>
+        <div class="nav-links">
+            <a href="#intro">Intro</a>
+            <a href="#tips">Tips</a>
+            <a href="#foods">Foods</a>
+            <a href="#recipes">Recipes</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="intro">
+        <h1>A Deep Guide to Avoiding Eye Disease Naturally</h1>
+        <p>
+            Modern life bombards our eyes with blue light, pollution, and screen glare, accelerating diseases such as
+            <strong>macular degeneration</strong>, <strong>cataracts</strong>, and <strong>dry-eye syndrome</strong>.
+            The good news? <strong>Up to 70&nbsp;% of these conditions are preventable</strong> through targeted nutrition,
+            smart habits, and regular eye care. Below you’ll find science-backed strategies, interactive checklists,
+            and mouth-watering foods that actively protect your retina, lens, and optic nerve.
+        </p>
+    </section>
+
+    <section id="tips">
+        <h2>Evidence-Based Daily Tips</h2>
+        <ul>
+            <li><strong>Follow the 20-20-20 rule:</strong> Every 20 minutes, look 20 feet away for 20 seconds to relax ciliary muscles.</li>
+            <li><strong>Block blue light:</strong> Use amber-tinted glasses or enable “night mode” after sunset to reduce retinal stress.</li>
+            <li><strong>Hydrate & blink:</strong> Consciously blink 15-20 times/minute and drink 2-3 L of water to prevent tear-film evaporation.</li>
+            <li><strong>Outdoor light:</strong> Spend at least 90 minutes/day in natural daylight to slow myopia progression in children & adults.</li>
+            <li><strong>Quit smoking:</strong> Smoking triples the risk of macular degeneration by reducing choroidal blood flow.</li>
+        </ul>
+        <button class="btn" onclick="toggleChecklist()">Interactive checklist ▼</button>
+        <ul id="checklist" style="display:none; margin-top:.5rem">
+            <li><label><input type="checkbox"> I just did the 20-20-20 exercise</label></li>
+            <li><label><input type="checkbox"> I put on blue-light blockers</label></li>
+            <li><label><input type="checkbox"> I drank a glass of water</label></li>
+        </ul>
+    </section>
+
+    <section id="foods">
+        <h2>Top 8 Foods for Eye Health</h2>
+        <div class="grid">
+            <!-- 1 -->
+            <div class="card">
+                <img loading="lazy" alt="Spinach leaves" src="https://i.pinimg.com/736x/13/bc/63/13bc6389b6dbe17789b49542631d6f39.jpg">
+                <h3>Spinach</h3>
+                <p>Rich in <strong>lutein & zeaxanthin</strong>—carotenoids that accumulate in the macula and filter harmful blue light.</p>
+            </div>
+            <!-- 2 -->
+            <div class="card">
+                <img loading="lazy" alt="Carrots" src="https://i.pinimg.com/736x/1f/2e/f6/1f2ef6b46c66c12700476e8787a46216.jpg">
+                <h3>Carrots</h3>
+                <p>Classic source of <strong>beta-carotene</strong> which converts to vitamin A for night vision & corneal integrity.</p>
+            </div>
+            <!-- 3 -->
+            <div class="card">
+                <img loading="lazy" alt="Salmon fillet" src="https://i.pinimg.com/736x/af/9d/a5/af9da5297325a2ffd126bb80a0f461ea.jpg">
+                <h3>Salmon</h3>
+                <p>Provides <strong>DHA & EPA omega-3s</strong> that combat dry eye & support retinal cell membranes.</p>
+            </div>
+            <!-- 4 -->
+            <div class="card">
+                <img loading="lazy" alt="Orange bell peppers" src="https://i.pinimg.com/736x/1e/1d/23/1e1d236b700a2ef020ac3abe697c8f7e.jpg">
+                <h3>Orange Bell Peppers</h3>
+                <p>Highest <strong>vitamin C</strong> among peppers—lowers cataract risk by quenching free radicals.</p>
+            </div>
+            <!-- 5 -->
+            <div class="card">
+                <img loading="lazy" alt="Egg yolk" src="https://i.pinimg.com/736x/e8/99/40/e89940e3d00cebec112c466a49ed3500.jpg">
+                <h3>Egg Yolks</h3>
+                <p>Highly bioavailable lutein & zeaxanthin plus zinc for enhanced absorption into retinal pigment epithelium.</p>
+            </div>
+            <!-- 6 -->
+            <div class="card">
+                <img loading="lazy" alt="Blueberries" src="https://i.pinimg.com/736x/77/1e/46/771e463e9cf5f1b0e490f282b6855014.jpg">
+                <h3>Blueberries</h3>
+                <p>Anthocyanins improve retinal blood flow and night vision adaptation.</p>
+            </div>
+            <!-- 7 -->
+            <div class="card">
+                <img loading="lazy" alt="Almonds" src="https://i.pinimg.com/1200x/fe/c2/07/fec207b7907afb6a5c6d72f8100c11cd.jpg">
+                <h3>Almonds</h3>
+                <p>Contains <strong>vitamin E</strong> that shields retinal cells from oxidative damage.</p>
+            </div>
+            <!-- 8 -->
+            <div class="card">
+                <img loading="lazy" alt="Kale" src="https://i.pinimg.com/736x/d5/cd/f5/d5cdf576a5c98227c5585885ab26249c.jpg">
+                <h3>Kale</h3>
+                <p>Double the lutein of spinach; lightly sauté with olive oil to boost carotenoid absorption.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="recipes">
+        <h2>Quick & Eye-Friendly Recipe</h2>
+        <h3>Salmon & Spinach Power Bowl (10 min)</h3>
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+            <li>100 g smoked salmon (omega-3)</li>
+            <li>2 cups baby spinach (lutein)</li>
+            <li>1 boiled egg (zinc)</li>
+            <li>½ avocado (vitamin E)</li>
+            <li>1 tbsp pumpkin seeds (zinc & vitamin E)</li>
+            <li>Olive oil & lemon dressing</li>
+        </ul>
+        <p><strong>Steps:</strong></p>
+        <ol>
+            <li>Layer spinach as the base.</li>
+            <li>Top with flaked salmon, sliced egg & avocado.</li>
+            <li>Sprinkle pumpkin seeds, drizzle olive oil + lemon.</li>
+            <li>Enjoy immediately for max carotenoid retention.</li>
+        </ol>
+    </section>
+
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>Can supplements replace food for eye health?</summary>
+            <p>Whole foods provide synergistic fiber & phytonutrients that supplements lack. Use supplements only if blood tests show deficiency.</p>
+        </details>
+        <details>
+            <summary>How long before diet changes protect the eyes?</summary>
+            <p>Retinal pigment density can improve in <strong>8–12 weeks</strong> after daily intake of 10 mg lutein + 2 mg zeaxanthin.</p>
+        </details>
+    </section>
+</main>
+
+<footer>
+    © 2025 VisionGuard | Crafted with ❤️ for healthy eyes
+</footer>
+
+<script>
+    function toggleChecklist(){
+        const list = document.getElementById('checklist');
+        list.style.display = list.style.display === 'none' ? 'block' : 'none';
+    }
+    // Simple smooth-scroll polyfill
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click',e=>{
+            e.preventDefault();
+            document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+        });
+    });
+</script>
+</body>
+</html>
